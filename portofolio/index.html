@@ -410,47 +410,53 @@
               </div>
             </article>
 
-            <!-- Noroc -->
-            <article class="card project project--noroc reveal">
+            <!-- Qari -->
+            <article class="card project project--qari reveal">
               <div class="project__visual" aria-hidden="true">
                 <div class="phone">
                   <div class="phone__screen">
                     <div class="phone__notch"></div>
-                    <div class="noroc">
-                      <div class="noroc__top"><span>Review · 8 due</span><span class="noroc__streak">12-day streak</span></div>
-                      <div class="meter__bar"><span style="--w: 40%"></span></div>
-                      <div class="noroc__card">
-                        <small>Translate</small>
-                        <b lang="ro">Bună dimineața!</b>
-                        <span class="noroc__answer">Good morning!</span>
+                    <div class="qari">
+                      <div class="qari__top"><span>112 · Al-Ikhlas</span><span class="qari__juz">Juz 30</span></div>
+                      <div class="qari__ayah">
+                        <p class="qari__ar" lang="ar" dir="rtl">قُلْ هُوَ ٱللَّهُ أَحَدٌ <span class="qari__num">١</span></p>
+                        <p class="qari__en">Say, "He is Allah, [who is] One,</p>
                       </div>
-                      <div class="noroc__grades">
-                        <span>Again<small>1m</small></span>
-                        <span>Hard<small>6m</small></span>
-                        <span class="is-picked">Good<small>1d</small></span>
-                        <span>Easy<small>4d</small></span>
+                      <div class="qari__ayah is-playing">
+                        <p class="qari__ar" lang="ar" dir="rtl"><span class="qari__word">ٱللَّهُ</span> ٱلصَّمَدُ <span class="qari__num">٢</span></p>
+                        <p class="qari__en">Allah, the Eternal Refuge.</p>
+                      </div>
+                      <div class="qari__ayah">
+                        <p class="qari__ar" lang="ar" dir="rtl">لَمْ يَلِدْ وَلَمْ يُولَدْ <span class="qari__num">٣</span></p>
+                        <p class="qari__en">He neither begets nor is born,</p>
+                      </div>
+                      <div class="qari__player">
+                        <span class="qari__play"></span>
+                        <span><b>Al-Ikhlas · 112:2</b><small>Abdullah Ali Jabir · repeat ×3</small></span>
                       </div>
                     </div>
                   </div>
                 </div>
-                <span class="float-badge float-badge--a">FSRS-6 scheduler</span>
-                <span class="float-badge float-badge--b">Jetpack Compose</span>
+                <span class="float-badge float-badge--a">604-page Mushaf</span>
+                <span class="float-badge float-badge--b">offline-first</span>
               </div>
 
               <div class="project__body">
                 <p class="project__meta"><span>Personal</span><span>2026</span><span class="project__flag project__flag--wip">In progress</span></p>
-                <h3 class="project__title">Noroc</h3>
+                <h3 class="project__title">Qari</h3>
                 <p class="project__summary">
-                  A native Android app that teaches Romanian to English speakers, built on real spaced repetition
-                  instead of mastery buckets.
+                  An offline-first Android Quran app with a verse list, a 604-page Madani Mushaf and recitation that
+                  follows along ayah by ayah.
                 </p>
                 <ul class="project__points">
-                  <li>FSRS-6 scheduler and review planner written in a pure-Kotlin core module, covered by unit tests.</li>
-                  <li>Jetpack Compose UI; lessons authored as YAML (notes, vocabulary, choice and sentence-building blocks) and checked by validators.</li>
-                  <li>Python tooling that extracts a reference grammar from PDF — decoding glyph IDs to recover broken ligatures — so every lesson cites its source.</li>
+                  <li>Gapless surah audio on Media3 with ayah and word highlighting, lock-screen controls, repeat ranges for memorization and offline downloads.</li>
+                  <li>Madani Mushaf rendered with per-page QPC fonts in an RTL pager; switch between list and Mushaf at the same ayah.</li>
+                  <li>Arabic search (normalized, or exact with harakat) and translation search; tafsir, footnotes, bookmarks and continue reading.</li>
+                  <li>A Python pipeline builds and validates the app's assets from source data during the Gradle build; 270+ unit and Robolectric tests.</li>
                 </ul>
                 <ul class="tags" aria-label="Technologies">
-                  <li class="tag">Kotlin</li><li class="tag">Jetpack Compose</li><li class="tag">Gradle</li>
+                  <li class="tag">Kotlin</li><li class="tag">Jetpack Compose</li><li class="tag">Material 3</li>
+                  <li class="tag">Media3</li><li class="tag">Room</li><li class="tag">Hilt</li>
                   <li class="tag">Python</li><li class="tag">Nix</li>
                 </ul>
               </div>
